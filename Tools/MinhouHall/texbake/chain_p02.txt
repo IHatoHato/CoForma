@@ -1,0 +1,6 @@
+p02 <- p01: 186 matches, 90 with depth
+p02 <- p03: 175 matches, 58 with depth
+p02 <- p12: 145 matches, 74 with depth
+p02: chain PnP inliers 24 fx 2133 C [-28.49   0.19  -2.58]
+  it0: PnP failed (72 matches)
+p02 saved

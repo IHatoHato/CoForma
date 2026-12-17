@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "E:\Unity\CoForma\Tools\MinhouHall\texbake\register_ms.py", line 51, in <module>
+    s = score(S, kp, dp, C, R, fx / 2)
+  File "E:\Unity\CoForma\Tools\MinhouHall\texbake\register_ms.py", line 17, in score
+    kr, dr = feats(ren)
+             ~~~~~^^^^^
+  File "E:\Unity\CoForma\Tools\MinhouHall\texbake\register.py", line 24, in feats
+    k, d = sift.detectAndCompute(g, None)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+cv2.error: OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\alloc.cpp:73: error: (-4:Insufficient memory) Failed to allocate 12000000 bytes in function 'OutOfMemoryError'
+

@@ -1,0 +1,5 @@
+p02 top multistart scores [0, 0, 0, 0, 0]
+  it0: PnP failed (82 matches)
+  it0: PnP failed (76 matches)
+  it0: PnP failed (59 matches)
+p02 FAILED

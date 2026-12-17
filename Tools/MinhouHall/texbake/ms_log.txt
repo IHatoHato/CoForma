@@ -1,0 +1,8 @@
+p01 top multistart scores [10, 7, 7, 5, 5]
+  it0: matches 113 inliers 10 fx 975 err 2.50px C [-16.95   1.9   -7.78]
+  it1: matches 122 inliers 23 fx 1170 err 2.35px C [-17.98   1.74  -8.06]
+  it2: matches 133 inliers 33 fx 1229 err 2.37px C [-18.29   1.7   -8.22]
+  it3: matches 143 inliers 32 fx 1290 err 2.00px C [-18.6    1.72  -8.34]
+  it0: matches 109 inliers 7 fx 1150 err 3.14px C [-17.92   2.33  -8.01]
+  it0: matches 136 inliers 7 fx 1350 err 0.79px C [-18.82   1.19  -8.55]
+p01 BEST inliers 32 err 2.0 fx 1290

@@ -1,0 +1,4 @@
+p05 <- p04: 468 matches, 145 with depth
+p05: chain PnP inliers 124 fx 2867 C [-3.32  1.18 21.5 ]
+  it0: PnP failed (76 matches)
+p05 saved

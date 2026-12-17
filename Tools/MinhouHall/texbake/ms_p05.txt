@@ -1,0 +1,5 @@
+p05 top multistart scores [0, 0, 0, 0, 0]
+  it0: PnP failed (94 matches)
+  it0: PnP failed (88 matches)
+  it0: matches 96 inliers 5 fx 1100 err 0.74px C [1.17 0.96 5.23]
+p05 FAILED

@@ -1,0 +1,6 @@
+p08 <- p07: 103 matches, 41 with depth
+p08 <- p09: 102 matches, 26 with depth
+p08 <- p10: 97 matches, 18 with depth
+p08: chain PnP inliers 8 fx 867 C [-7.85  3.52 -3.65]
+  it0: PnP failed (55 matches)
+p08 saved

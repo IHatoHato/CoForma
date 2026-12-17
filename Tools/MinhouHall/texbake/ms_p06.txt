@@ -1,0 +1,10 @@
+p06 top multistart scores [16, 14, 12, 11, 7]
+  it0: matches 114 inliers 16 fx 1500 err 2.46px C [18.85  1.77 18.03]
+  it1: matches 123 inliers 19 fx 1725 err 2.59px C [20.23  1.62 18.89]
+  it2: matches 114 inliers 27 fx 1811 err 1.97px C [20.77  1.49 19.3 ]
+  it3: matches 103 inliers 30 fx 1811 err 2.28px C [20.79  1.4  19.34]
+  it0: matches 94 inliers 14 fx 1050 err 2.94px C [16.43  2.19 14.56]
+  it1: PnP failed (104 matches)
+  it0: matches 101 inliers 12 fx 1450 err 2.73px C [18.36  1.21 17.75]
+  it1: matches 105 inliers 8 fx 1885 err 2.31px C [21.16  1.49 20.33]
+p06 BEST inliers 30 err 2.28 fx 1811

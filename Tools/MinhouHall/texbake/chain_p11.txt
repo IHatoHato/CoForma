@@ -1,0 +1,6 @@
+p11 <- p01: 845 matches, 405 with depth
+p11 <- p12: 930 matches, 564 with depth
+p11 <- p09: 141 matches, 43 with depth
+p11: chain PnP inliers 672 fx 1600 C [-19.29   1.4  -10.34]
+  it0: matches 163 inliers 6 fx 1120 err 3.08px C [-15.91   3.46  -6.44]
+p11 saved

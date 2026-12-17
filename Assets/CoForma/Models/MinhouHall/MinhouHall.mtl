@@ -1,0 +1,123 @@
+newmtl Wood_Dark
+Ka 0 0 0
+Kd 0.230 0.150 0.100
+Ks 0.02 0.02 0.02
+Ns 10
+d 1
+illum 2
+map_Kd Textures/wood_dark.png
+
+newmtl Wood_Planks
+Ka 0 0 0
+Kd 0.420 0.260 0.150
+Ks 0.02 0.02 0.02
+Ns 10
+d 1
+illum 2
+map_Kd Textures/wood_planks.png
+
+newmtl Plaster
+Ka 0 0 0
+Kd 0.930 0.920 0.870
+Ks 0.02 0.02 0.02
+Ns 10
+d 1
+illum 2
+map_Kd Textures/plaster.png
+
+newmtl Roof_Tile
+Ka 0 0 0
+Kd 0.360 0.370 0.340
+Ks 0.02 0.02 0.02
+Ns 10
+d 1
+illum 2
+map_Kd Textures/roof_tile.png
+
+newmtl Roof_Under
+Ka 0 0 0
+Kd 0.200 0.140 0.100
+Ks 0.02 0.02 0.02
+Ns 10
+d 1
+illum 2
+map_Kd Textures/rafters.png
+
+newmtl Stone_Wall
+Ka 0 0 0
+Kd 0.660 0.640 0.620
+Ks 0.02 0.02 0.02
+Ns 10
+d 1
+illum 2
+map_Kd Textures/stone_herringbone.png
+
+newmtl Stone_Top
+Ka 0 0 0
+Kd 0.800 0.770 0.720
+Ks 0.02 0.02 0.02
+Ns 10
+d 1
+illum 2
+map_Kd Textures/stone_slab.png
+
+newmtl Stone_Base
+Ka 0 0 0
+Kd 0.820 0.790 0.720
+Ks 0.02 0.02 0.02
+Ns 10
+d 1
+illum 2
+map_Kd Textures/stone_slab.png
+
+newmtl Lattice
+Ka 0 0 0
+Kd 0.200 0.130 0.090
+Ks 0.02 0.02 0.02
+Ns 10
+d 1
+illum 2
+map_Kd Textures/lattice.png
+
+newmtl Lantern_Red
+Ka 0 0 0
+Kd 0.850 0.120 0.080
+Ks 0.02 0.02 0.02
+Ns 10
+d 1
+illum 2
+map_Kd Textures/lantern.png
+
+newmtl Tassel_Gold
+Ka 0 0 0
+Kd 0.950 0.750 0.150
+Ks 0.02 0.02 0.02
+Ns 10
+d 1
+illum 2
+
+newmtl Plaster_Ridge
+Ka 0 0 0
+Kd 0.750 0.740 0.700
+Ks 0.02 0.02 0.02
+Ns 10
+d 1
+illum 2
+map_Kd Textures/plaster.png
+
+newmtl Interior_Dark
+Ka 0 0 0
+Kd 0.080 0.060 0.050
+Ks 0.02 0.02 0.02
+Ns 10
+d 1
+illum 2
+
+newmtl Red_Paper
+Ka 0 0 0
+Kd 0.750 0.080 0.060
+Ks 0.02 0.02 0.02
+Ns 10
+d 1
+illum 2
+
